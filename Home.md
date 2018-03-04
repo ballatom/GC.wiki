@@ -1,7 +1,6 @@
 Welcome to the GC wiki!
 
-1. Clients
-1. Fournisseurs
+1. Clients-Fournisseurs
 1. Stock
 1. Ventes
  1. Listes de prix
